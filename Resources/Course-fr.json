@@ -1,0 +1,628 @@
+{
+  "language": "fr",
+  "ui": {
+    "course": "Cours",
+    "glossary": "Glossaire",
+    "certificate": "Certificat",
+    "settings": "Réglages",
+    "tagline": "Gagnez des connaissances. Rien de plus.",
+    "hero": "Comprendre la blockchain.\nProtéger ses clés.",
+    "offline": "12 leçons · Toujours disponibles hors ligne",
+    "today": "LEÇON DU JOUR",
+    "continue": "Continuer à apprendre",
+    "start": "Commencer la leçon",
+    "review": "Revoir la leçon",
+    "progress": "Progression du cours",
+    "streak": "Série d’apprentissage",
+    "days": "jours",
+    "complete": "terminées",
+    "level1": "01 / Fondamentaux",
+    "level2": "02 / Clés et portefeuilles",
+    "level3": "03 / Sécurité en pratique",
+    "minute": "min de lecture",
+    "takeaway": "À retenir",
+    "check": "Vérifier ses connaissances",
+    "quiz": "Quiz de la leçon",
+    "exam": "Examen final",
+    "examDesc": "Terminez les 12 leçons, puis répondez à 12 questions. Au moins 10 bonnes réponses débloquent le certificat. Réessayez librement.",
+    "locked": "Terminez d’abord toutes les leçons",
+    "beginExam": "Commencer l’examen",
+    "question": "Question",
+    "submit": "Vérifier la réponse",
+    "next": "Question suivante",
+    "finish": "Voir les résultats",
+    "correct": "Correct",
+    "incorrect": "À revoir",
+    "passed": "Connaissances acquises",
+    "retryTitle": "Continuez à apprendre",
+    "lessonPass": "Vous avez répondu juste aux deux questions. Cette leçon est terminée.",
+    "lessonFail": "Relisez les explications et réessayez. Les deux réponses doivent être correctes pour terminer la leçon.",
+    "examPass": "Votre certificat est prêt. Il atteste la fin de ce cours pédagogique.",
+    "examFail": "Il faut 10 bonnes réponses sur 12. Revoyez les leçons et réessayez quand vous le souhaitez.",
+    "retry": "Réessayer",
+    "done": "Terminer",
+    "search": "Rechercher un terme",
+    "noResults": "Aucun terme trouvé",
+    "searchHint": "Essayez un mot plus court. Toutes les définitions sont hors ligne.",
+    "certTitle": "Certificat de réussite",
+    "certCourse": "Blockchain et sécurité numérique",
+    "certBody": "A terminé 12 leçons et réussi l’examen de connaissances.",
+    "certDisclaimer": "Attestation pédagogique uniquement. Aucune accréditation professionnelle ni qualification financière.",
+    "certName": "Nom sur le certificat",
+    "learner": "Apprenant autonome",
+    "sharePDF": "Créer et partager le PDF",
+    "certLocked": "Enrichissez vos connaissances, une leçon à la fois.",
+    "certReady": "Vos connaissances, attestées.",
+    "reminders": "Rappels d’apprentissage",
+    "reminderExplain": "Choisissez un rappel quotidien. Un rappel du soir est prévu uniquement si votre série est active et que vous n’avez pas étudié aujourd’hui. Tous les rappels restent sur cet appareil.",
+    "daily": "Leçon quotidienne",
+    "evening": "Préserver ma série à 20 h",
+    "time": "Heure de la leçon",
+    "allow": "Activer les rappels",
+    "denied": "Les notifications sont désactivées dans les réglages système. Vos leçons et votre progression fonctionnent toujours.",
+    "openSettings": "Ouvrir les réglages système",
+    "cloud": "Progression iCloud",
+    "cloudExplain": "Synchronisez les leçons terminées, meilleurs scores et dates d’étude dans votre base iCloud privée. Le nom du certificat reste sur cet appareil. Les leçons ne nécessitent aucune connexion.",
+    "sync": "Synchroniser",
+    "cloudOff": "Enregistré sur cet appareil",
+    "cloudBusy": "Synchronisation en cours…",
+    "cloudOK": "Progression synchronisée avec iCloud",
+    "cloudUnavailable": "iCloud est indisponible. Votre progression est conservée ici. Réessayez après connexion au compte ou au réseau.",
+    "saveError": "Le stockage n’a pas pu être mis à jour. Gardez l’app ouverte et réessayez.",
+    "privacy": "Confidentialité et apprentissage",
+    "privacyBody": "Sans publicité, achats, analyse ni suivi. Aucune connexion à un portefeuille, transaction ou recommandation de placement. Cette app enseigne la technologie et la sécurité. Progression locale ; iCloud facultatif via votre compte Apple privé. Vous choisissez de partager le PDF.",
+    "language": "La langue suit les réglages système",
+    "ready": "Leçon prête",
+    "notificationBody": "Quelques minutes pour la technologie et la sécurité numérique.",
+    "streakNotice": "Préservez votre série d’apprentissage",
+    "streakBody": "Vous n’avez pas étudié aujourd’hui. Une courte révision préserve votre série.",
+    "widgetName": "Apprentissage en un regard",
+    "widgetDesc": "Leçon du jour, progression et carte du cours.",
+    "quizLabel": "Quiz des leçons",
+    "diagram": "Schéma explicatif",
+    "records": "Données",
+    "hash": "Empreinte",
+    "network": "Réseau",
+    "private": "Privé",
+    "public": "Public",
+    "verify": "Vérifier",
+    "protect": "Protéger",
+    "pause": "Faire une pause",
+    "read": "Lire",
+    "reviewed": "Révision enregistrée",
+    "recordReview": "Enregistrer la révision du jour",
+    "exitQuiz": "Quitter le quiz ?",
+    "exitBody": "Les réponses de cette tentative seront perdues. Les leçons terminées restent enregistrées.",
+    "leave": "Quitter",
+    "cancel": "Continuer",
+    "error": "Une action est nécessaire",
+    "pdfError": "Le PDF n’a pas pu être créé. Réessayez.",
+    "notAccredited": "Attestation personnelle",
+    "best": "Meilleur résultat",
+    "courseMap": "Carte du cours"
+  },
+  "lessons": [
+    {
+      "id": 0,
+      "level": 0,
+      "title": "Un registre partagé",
+      "paragraphs": [
+        "Une blockchain est un registre partagé tenu par un réseau. Les données sont regroupées en blocs. Un nouveau bloc fait référence à un précédent, créant un historique ordonné que les participants peuvent consulter.",
+        "Des copies peuvent exister sur de nombreux ordinateurs. Cela réduit la dépendance à un seul gardien, mais ne prouve pas que chaque affirmation sur le monde réel inscrite dans le registre est vraie."
+      ],
+      "takeaway": "Un historique partagé exige des règles et une vérification attentive.",
+      "diagram": "chain",
+      "questions": [
+        {
+          "id": 0,
+          "prompt": "Que structure une blockchain ?",
+          "options": [
+            "Un historique de données liées",
+            "Une liste de mots de passe privés",
+            "Uniquement des photos"
+          ],
+          "answer": 0,
+          "explanation": "Les blocs relient des données dans un historique ordonné."
+        },
+        {
+          "id": 1,
+          "prompt": "Une affirmation enregistrée devient-elle vraie automatiquement ?",
+          "options": [
+            "Oui, toujours",
+            "Non, la saisie peut être fausse",
+            "Seulement la nuit"
+          ],
+          "answer": 1,
+          "explanation": "Un réseau peut valider des données sans vérifier leur vérité dans le monde réel."
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "level": 0,
+      "title": "Les empreintes relient les blocs",
+      "paragraphs": [
+        "Une fonction de hachage transforme des données en empreinte de taille fixe. La même entrée produit la même empreinte. Une petite modification donne normalement un résultat très différent. Le hachage n’est pas du chiffrement et ne permet pas de retrouver le texte original.",
+        "Un bloc peut contenir l’empreinte du bloc précédent. Modifier d’anciennes données change leur empreinte et rompt le lien suivant. Les règles du réseau déterminent l’historique accepté ; le hachage seul n’empêche pas toutes les attaques."
+      ],
+      "takeaway": "Une empreinte détecte des modifications. Elle ne masque pas les données.",
+      "diagram": "hash",
+      "questions": [
+        {
+          "id": 2,
+          "prompt": "À quoi sert une empreinte ?",
+          "options": [
+            "Détecter une modification",
+            "Retrouver un mot de passe oublié",
+            "Masquer tous les registres publics"
+          ],
+          "answer": 0,
+          "explanation": "Comparer les empreintes aide à détecter les modifications."
+        },
+        {
+          "id": 3,
+          "prompt": "Le hachage est-il du chiffrement ?",
+          "options": [
+            "Oui",
+            "Seulement pour les gros fichiers",
+            "Non"
+          ],
+          "answer": 2,
+          "explanation": "Le chiffrement est réversible avec une clé ; le hachage ne l’est pas."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "level": 0,
+      "title": "Un accord sans gardien unique",
+      "paragraphs": [
+        "Le consensus permet aux participants d’un réseau de s’accorder sur un historique valide. Les nœuds vérifient les règles, dont les signatures et transferts valides, avant d’accepter de nouvelles données. Les méthodes varient selon le réseau.",
+        "Certaines méthodes utilisent du travail de calcul ; d’autres des actifs immobilisés et des règles de validation. Aucune ne supprime tous les risques. Perturbations, contrôle concentré et erreurs logicielles peuvent affecter cet accord."
+      ],
+      "takeaway": "Le consensus est un accord selon des règles, pas une vérité universelle.",
+      "diagram": "network",
+      "questions": [
+        {
+          "id": 4,
+          "prompt": "Que vérifie un nœud ?",
+          "options": [
+            "La popularité d’une app",
+            "Le respect des règles du réseau",
+            "Le fond d’écran du téléphone"
+          ],
+          "answer": 1,
+          "explanation": "Les nœuds vérifient les données selon leurs règles."
+        },
+        {
+          "id": 5,
+          "prompt": "Le consensus élimine-t-il tous les risques ?",
+          "options": [
+            "Non",
+            "Oui",
+            "Seulement avec un logo vert"
+          ],
+          "answer": 0,
+          "explanation": "Les risques logiciels, de contrôle et de connexion persistent."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "level": 0,
+      "title": "Transactions et confirmation",
+      "paragraphs": [
+        "Une transaction est une demande signée de modification du registre. Le réseau la vérifie et peut l’inclure dans un bloc. L’envoi n’est pas une confirmation. Une demande en attente peut échouer ou être remplacée selon les règles du réseau.",
+        "Les frais couvrent des ressources limitées et varient avec la demande. Une confirmation atteste l’inclusion. Certains réseaux exigent du temps ou des blocs supplémentaires avant de considérer le résultat définitif. Un transfert n’est pas forcément instantané ni réversible."
+      ],
+      "takeaway": "Vérifiez réseau, destination et caractère définitif du transfert.",
+      "diagram": "chain",
+      "questions": [
+        {
+          "id": 6,
+          "prompt": "L’envoi équivaut-il à une confirmation définitive ?",
+          "options": [
+            "Oui",
+            "Non",
+            "Seulement sur tablette"
+          ],
+          "answer": 1,
+          "explanation": "Une demande envoyée peut rester en attente ou échouer."
+        },
+        {
+          "id": 7,
+          "prompt": "Pourquoi les frais du réseau varient-ils ?",
+          "options": [
+            "Ressources limitées et demande variable",
+            "Luminosité de l’écran",
+            "Nom de l’app"
+          ],
+          "answer": 0,
+          "explanation": "Les ressources sont limitées et la demande change."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "level": 1,
+      "title": "Clés publiques et privées",
+      "paragraphs": [
+        "Une clé privée autorise des signatures numériques. Une clé publique aide à les vérifier. Une adresse est une destination propre au réseau, calculée selon ses règles ; elle ne correspond pas toujours à la clé publique.",
+        "Une signature prouve le contrôle d’une clé pour un message, pas l’honnêteté du signataire. Ne saisissez jamais une clé privée dans un message ou une conversation d’assistance. Partager une adresse peut révéler une activité : public ne signifie pas anonyme."
+      ],
+      "takeaway": "Gardez les clés privées secrètes. Vérifiez la portée d’une signature.",
+      "diagram": "keys",
+      "questions": [
+        {
+          "id": 8,
+          "prompt": "Quelle clé doit rester secrète ?",
+          "options": [
+            "La clé publique",
+            "La clé privée",
+            "Le numéro d’une leçon"
+          ],
+          "answer": 1,
+          "explanation": "Une clé privée peut autoriser des actions."
+        },
+        {
+          "id": 9,
+          "prompt": "Une signature valide prouve-t-elle l’honnêteté ?",
+          "options": [
+            "Oui",
+            "Non",
+            "Seulement en semaine"
+          ],
+          "answer": 1,
+          "explanation": "Elle prouve le contrôle de la clé pour un message, pas la fiabilité de la personne."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "level": 1,
+      "title": "Ce que gère un portefeuille",
+      "paragraphs": [
+        "Un portefeuille gère les clés et prépare des demandes. Les actifs numériques sont représentés dans le registre du réseau ; ce ne sont pas des fichiers dans l’app. Le solde affiché dépend du réseau et de la source de données.",
+        "En gestion autonome, vous contrôlez clés et récupération. Avec un service dépositaire, le service contrôle les clés et l’accès. Un portefeuille matériel peut isoler les opérations sur les clés, mais ne protège pas d’une demande dangereuse que vous approuvez sans la comprendre."
+      ],
+      "takeaway": "Sachez qui contrôle les clés et ce que chaque approbation permet.",
+      "diagram": "keys",
+      "questions": [
+        {
+          "id": 10,
+          "prompt": "Que gère surtout un portefeuille ?",
+          "options": [
+            "Les clés et les demandes",
+            "Des pièces physiques",
+            "Tous les ordinateurs du réseau"
+          ],
+          "answer": 0,
+          "explanation": "Il gère les clés et prépare des demandes au réseau."
+        },
+        {
+          "id": 11,
+          "prompt": "Qui contrôle les clés chez un service dépositaire ?",
+          "options": [
+            "Tous les visiteurs",
+            "Le service",
+            "Le fabricant du téléphone"
+          ],
+          "answer": 1,
+          "explanation": "Le service contrôle les clés et les règles d’accès."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "level": 1,
+      "title": "Récupérer sans exposer",
+      "paragraphs": [
+        "Une phrase de récupération peut restaurer l’accès aux clés dans un portefeuille compatible. Quiconque l’obtient peut prendre le contrôle. Conservez-la de façon privée et durable, loin des formulaires en ligne, appareils photo, conversations et stockages non fiables.",
+        "Vérifiez les instructions avant d’en avoir besoin. N’utilisez jamais de vraie phrase dans cette app. Une phrase perdue peut être irrécupérable ; une phrase copiée ne redevient pas secrète. Suivez les consignes officielles de récupération et de migration."
+      ],
+      "takeaway": "Une assistance légitime n’a pas besoin de votre phrase de récupération.",
+      "diagram": "shield",
+      "questions": [
+        {
+          "id": 12,
+          "prompt": "Où saisir une phrase de récupération ?",
+          "options": [
+            "Dans tout formulaire d’assistance",
+            "Uniquement dans un processus compatible vérifié",
+            "Sur un profil public"
+          ],
+          "answer": 1,
+          "explanation": "Utilisez un processus vérifié, jamais une conversation ou un formulaire public."
+        },
+        {
+          "id": 13,
+          "prompt": "Une phrase copiée peut-elle redevenir secrète ?",
+          "options": [
+            "Oui, en supprimant un message",
+            "Oui, en renommant le portefeuille",
+            "Non"
+          ],
+          "answer": 2,
+          "explanation": "D’autres personnes peuvent conserver des copies après la suppression."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "level": 1,
+      "title": "Réseaux et destinations",
+      "paragraphs": [
+        "Une adresse doit correspondre au réseau et à la destination voulus. Des formats semblables ne garantissent pas la compatibilité. Un réseau non pris en charge peut rendre la récupération difficile ou impossible.",
+        "Un logiciel malveillant peut remplacer une adresse copiée. Comparez la destination complète sur un écran fiable et vérifiez le réseau indépendamment. Suivez les instructions officielles des services réels ; ce cours ne demande aucun transfert."
+      ],
+      "takeaway": "Un format d’adresse familier ne prouve pas le bon réseau.",
+      "diagram": "network",
+      "questions": [
+        {
+          "id": 14,
+          "prompt": "Des formats similaires prouvent-ils la compatibilité ?",
+          "options": [
+            "Non",
+            "Oui",
+            "Seulement s’ils sont courts"
+          ],
+          "answer": 0,
+          "explanation": "Plusieurs réseaux peuvent utiliser des formats proches."
+        },
+        {
+          "id": 15,
+          "prompt": "Que vérifier après avoir collé une adresse ?",
+          "options": [
+            "Le premier caractère seulement",
+            "La destination complète et le réseau",
+            "La couleur de l’app seulement"
+          ],
+          "answer": 1,
+          "explanation": "Le presse-papiers peut être manipulé pour changer la destination."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "level": 2,
+      "title": "Reconnaître l’hameçonnage",
+      "paragraphs": [
+        "L’hameçonnage imite un service fiable pour voler des secrets ou obtenir une approbation dangereuse. Urgence, pièces jointes inattendues et demandes de phrase de récupération sont des signaux d’alerte. Une belle page ou un logo familier ne prouvent rien.",
+        "Ouvrez un service via une adresse connue ou une source officielle vérifiée séparément. Lisez tout le domaine. Ne suivez pas des instructions uniquement parce qu’un message prétend votre compte en danger. Faites une pause et vérifiez par un autre canal."
+      ],
+      "takeaway": "L’urgence invite à ralentir et vérifier.",
+      "diagram": "shield",
+      "questions": [
+        {
+          "id": 16,
+          "prompt": "Une assistance demande votre phrase de récupération. Que faire ?",
+          "options": [
+            "L’envoyer vite",
+            "Arrêter et vérifier indépendamment",
+            "La publier"
+          ],
+          "answer": 1,
+          "explanation": "Ne partagez pas votre phrase de récupération avec une assistance."
+        },
+        {
+          "id": 17,
+          "prompt": "Une page professionnelle prouve-t-elle l’authenticité ?",
+          "options": [
+            "Oui",
+            "Non",
+            "Seulement si elle est animée"
+          ],
+          "answer": 1,
+          "explanation": "L’apparence et les logos peuvent être copiés."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "level": 2,
+      "title": "Lire avant d’approuver",
+      "paragraphs": [
+        "Les contrats intelligents sont des programmes exécutés selon les règles du réseau. Une demande peut autoriser une signature, un transfert ou l’utilisation d’actifs par un contrat. Les conséquences diffèrent même si aucun transfert immédiat n’apparaît.",
+        "Inspectez réseau, contrat, destinataire et étendue des droits. Évitez les permissions illimitées incomprises. Un audit réduit certaines incertitudes sans garantir la sécurité. Rejetez une demande floue et consultez une documentation vérifiée."
+      ],
+      "takeaway": "Une signature peut autoriser plus qu’une simple connexion.",
+      "diagram": "shield",
+      "questions": [
+        {
+          "id": 18,
+          "prompt": "Une approbation sans transfert immédiat peut-elle compter ?",
+          "options": [
+            "Non",
+            "Oui",
+            "Seulement dans un navigateur"
+          ],
+          "answer": 1,
+          "explanation": "Une permission peut permettre une action ultérieure."
+        },
+        {
+          "id": 19,
+          "prompt": "Que faire face à une demande floue ?",
+          "options": [
+            "Accepter pour voir",
+            "Partager sa clé privée",
+            "Refuser et vérifier"
+          ],
+          "answer": 2,
+          "explanation": "Refusez les demandes floues et consultez une documentation fiable."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "level": 2,
+      "title": "Une routine plus sûre",
+      "paragraphs": [
+        "Mettez à jour système et apps fiables. Utilisez un code d’accès robuste et, si disponibles, des clés d’accès ou de sécurité. Téléchargez depuis des sources vérifiées et contrôlez les permissions.",
+        "Séparez apprentissage et gestion d’actifs réels. Gardez les éléments de récupération hors ligne, vérifiez les destinations et prenez le temps de lire avant de signer. Aucun outil ne sécurise tout. Une liste écrite aide à garder de bonnes habitudes même sous pression."
+      ],
+      "takeaway": "La sécurité est une méthode répétable, pas un produit unique.",
+      "diagram": "shield",
+      "questions": [
+        {
+          "id": 20,
+          "prompt": "Quelle habitude renforce la sécurité ?",
+          "options": [
+            "Ignorer les mises à jour",
+            "Utiliser des logiciels vérifiés et à jour",
+            "Partager son code"
+          ],
+          "answer": 1,
+          "explanation": "Les mises à jour et les sources fiables réduisent des risques courants."
+        },
+        {
+          "id": 21,
+          "prompt": "Que faire en cas de demande urgente ?",
+          "options": [
+            "Sauter les contrôles",
+            "Suivre calmement une liste de vérification",
+            "Envoyer ses secrets immédiatement"
+          ],
+          "answer": 1,
+          "explanation": "Une liste aide à décider avec constance sous pression."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "level": 2,
+      "title": "Réagir à un incident présumé",
+      "paragraphs": [
+        "Si une demande semble dangereuse, cessez d’interagir. N’envoyez pas de secrets et n’approuvez pas une seconde demande censée réparer la première. Notez les détails non secrets : heure, identifiant public de transaction, domaine du site.",
+        "Utilisez un appareil sain et une assistance officielle vérifiée indépendamment. Si des clés sont exposées, suivez les consignes officielles de migration du portefeuille. Des offres de récupération exigeant secrets ou paiement préalable peuvent aggraver les dégâts. Aucun résultat n’est garanti."
+      ],
+      "takeaway": "Arrêter, documenter sans secrets, vérifier chaque étape séparément.",
+      "diagram": "shield",
+      "questions": [
+        {
+          "id": 22,
+          "prompt": "Que faire en premier après une approbation suspecte ?",
+          "options": [
+            "Approuver une réparation",
+            "Cesser l’interaction",
+            "Partager sa phrase de récupération"
+          ],
+          "answer": 1,
+          "explanation": "Arrêter limite les risques supplémentaires."
+        },
+        {
+          "id": 23,
+          "prompt": "Quel détail peut être noté pour une enquête ?",
+          "options": [
+            "Une clé privée",
+            "Une phrase de récupération",
+            "Un identifiant public de transaction"
+          ],
+          "answer": 2,
+          "explanation": "Un identifiant public aide l’enquête sans révéler de secret."
+        }
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "id": 0,
+      "title": "Blockchain",
+      "definition": "Un historique de blocs liés tenu selon les règles d’un réseau."
+    },
+    {
+      "id": 1,
+      "title": "Bloc",
+      "definition": "Un groupe de données pouvant référencer un bloc antérieur."
+    },
+    {
+      "id": 2,
+      "title": "Empreinte",
+      "definition": "Une empreinte de taille fixe ; pas un chiffrement réversible."
+    },
+    {
+      "id": 3,
+      "title": "Nœud",
+      "definition": "Un ordinateur participant au réseau et vérifiant ses règles."
+    },
+    {
+      "id": 4,
+      "title": "Consensus",
+      "definition": "La manière de s’accorder sur un historique partagé valide."
+    },
+    {
+      "id": 5,
+      "title": "Transaction",
+      "definition": "Une demande signée de modification du registre du réseau."
+    },
+    {
+      "id": 6,
+      "title": "Confirmation",
+      "definition": "Preuve d’inclusion d’une transaction ; les règles de finalité varient."
+    },
+    {
+      "id": 7,
+      "title": "Frais de réseau",
+      "definition": "Un coût pour utiliser des ressources réseau limitées."
+    },
+    {
+      "id": 8,
+      "title": "Clé privée",
+      "definition": "Une donnée secrète autorisant des signatures numériques."
+    },
+    {
+      "id": 9,
+      "title": "Clé publique",
+      "definition": "Une information pour vérifier une signature de la clé privée associée."
+    },
+    {
+      "id": 10,
+      "title": "Adresse",
+      "definition": "Une destination dérivée selon les règles d’un réseau précis."
+    },
+    {
+      "id": 11,
+      "title": "Signature numérique",
+      "definition": "Une preuve de contrôle d’une clé pour un message, pas d’honnêteté."
+    },
+    {
+      "id": 12,
+      "title": "Portefeuille",
+      "definition": "Un outil pour gérer les clés et préparer les demandes au réseau."
+    },
+    {
+      "id": 13,
+      "title": "Gestion autonome",
+      "definition": "Une organisation où vous contrôlez clés et récupération."
+    },
+    {
+      "id": 14,
+      "title": "Service dépositaire",
+      "definition": "Un service contrôlant les clés et les règles d’accès au compte."
+    },
+    {
+      "id": 15,
+      "title": "Phrase de récupération",
+      "definition": "Des mots secrets restaurant les clés dans un portefeuille compatible."
+    },
+    {
+      "id": 16,
+      "title": "Hameçonnage",
+      "definition": "Une usurpation visant des secrets ou une approbation dangereuse."
+    },
+    {
+      "id": 17,
+      "title": "Contrat intelligent",
+      "definition": "Un programme exécuté selon les règles d’un réseau."
+    },
+    {
+      "id": 18,
+      "title": "Permission",
+      "definition": "Une autorisation pouvant permettre des actions futures ; vérifiez sa portée."
+    },
+    {
+      "id": 19,
+      "title": "Finalité",
+      "definition": "Le moment où les règles du réseau considèrent un résultat définitif."
+    }
+  ]
+}

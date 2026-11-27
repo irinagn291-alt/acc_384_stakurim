@@ -1,0 +1,628 @@
+{
+  "language": "de",
+  "ui": {
+    "course": "Kurs",
+    "glossary": "Glossar",
+    "certificate": "Zertifikat",
+    "settings": "Einstellungen",
+    "tagline": "Hier gewinnst du Wissen. Sonst nichts.",
+    "hero": "Verstehe Blockchain.\nSchütze deine Schlüssel.",
+    "offline": "12 Lektionen · Immer offline verfügbar",
+    "today": "LEKTION DES TAGES",
+    "continue": "Weiterlernen",
+    "start": "Lektion starten",
+    "review": "Lektion wiederholen",
+    "progress": "Kursfortschritt",
+    "streak": "Lernserie",
+    "days": "Tage",
+    "complete": "abgeschlossen",
+    "level1": "01 / Grundlagen",
+    "level2": "02 / Schlüssel & Wallets",
+    "level3": "03 / Sicherheit im Alltag",
+    "minute": "Min. Lesezeit",
+    "takeaway": "Merke dir",
+    "check": "Wissen überprüfen",
+    "quiz": "Lektionsquiz",
+    "exam": "Abschlussprüfung",
+    "examDesc": "Schließe alle 12 Lektionen ab und beantworte 12 Fragen. Mindestens 10 richtige Antworten schalten dein Zertifikat frei. Wiederholungen sind kostenlos.",
+    "locked": "Zuerst alle Lektionen abschließen",
+    "beginExam": "Prüfung starten",
+    "question": "Frage",
+    "submit": "Antwort prüfen",
+    "next": "Nächste Frage",
+    "finish": "Ergebnis ansehen",
+    "correct": "Richtig",
+    "incorrect": "Noch einmal ansehen",
+    "passed": "Wissen gefestigt",
+    "retryTitle": "Weiter üben",
+    "lessonPass": "Beide Antworten sind richtig. Diese Lektion ist abgeschlossen.",
+    "lessonFail": "Lies die Erklärungen und versuche es erneut. Für den Abschluss müssen beide Antworten richtig sein.",
+    "examPass": "Dein Zertifikat ist bereit. Es bestätigt den Abschluss dieses Lernkurses.",
+    "examFail": "Du brauchst 10 von 12 richtigen Antworten. Wiederhole die Lektionen und versuche es erneut.",
+    "retry": "Erneut versuchen",
+    "done": "Fertig",
+    "search": "Begriffe suchen",
+    "noResults": "Keine passenden Begriffe",
+    "searchHint": "Versuche ein kürzeres Wort. Alle Erklärungen sind offline gespeichert.",
+    "certTitle": "Teilnahmezertifikat",
+    "certCourse": "Blockchain & digitale Sicherheit",
+    "certBody": "Hat 12 Lektionen abgeschlossen und die Wissensprüfung bestanden.",
+    "certDisclaimer": "Reiner Lernnachweis. Keine berufliche Anerkennung oder Finanzqualifikation.",
+    "certName": "Name auf dem Zertifikat",
+    "learner": "Selbstständig Lernende",
+    "sharePDF": "PDF erstellen & teilen",
+    "certLocked": "Erweitere dein Wissen, Lektion für Lektion.",
+    "certReady": "Dein Wissen, dokumentiert.",
+    "reminders": "Lernerinnerungen",
+    "reminderExplain": "Wähle eine tägliche Erinnerung. Eine Abend-Erinnerung wird nur geplant, wenn deine Lernserie aktiv ist und du heute noch nicht gelernt hast. Alle Erinnerungen bleiben auf diesem Gerät.",
+    "daily": "Tägliche Lektion",
+    "evening": "Lernserie um 20:00 sichern",
+    "time": "Lernzeit",
+    "allow": "Erinnerungen aktivieren",
+    "denied": "Mitteilungen sind in den Systemeinstellungen deaktiviert. Lektionen und Fortschritt funktionieren weiterhin.",
+    "openSettings": "Systemeinstellungen öffnen",
+    "cloud": "iCloud-Fortschritt",
+    "cloudExplain": "Synchronisiere optional abgeschlossene Lektionen, Bestwerte und Lerntage mit deiner privaten iCloud-Datenbank. Der Name auf dem Zertifikat bleibt auf diesem Gerät. Lektionen benötigen keine Verbindung.",
+    "sync": "Jetzt synchronisieren",
+    "cloudOff": "Auf diesem Gerät gespeichert",
+    "cloudBusy": "Fortschritt wird synchronisiert…",
+    "cloudOK": "Fortschritt mit iCloud synchronisiert",
+    "cloudUnavailable": "iCloud ist nicht verfügbar. Dein Fortschritt ist hier sicher. Melde dich an oder stelle die Verbindung wieder her.",
+    "saveError": "Der Speicher konnte nicht aktualisiert werden. Lass die App geöffnet und versuche es erneut.",
+    "privacy": "Datenschutz & Lernen",
+    "privacyBody": "Keine Werbung, Käufe, Analysen oder Tracking. Keine Wallet-Verbindung, Transaktionen oder Anlageempfehlungen. Diese App erklärt Technik und Sicherheit. Fortschritt bleibt lokal; optionales iCloud nutzt dein privates Apple-Konto. Du entscheidest, ob du das PDF teilst.",
+    "language": "Sprache gemäß Systemeinstellungen",
+    "ready": "Lektion bereit",
+    "notificationBody": "Ein paar Minuten für Technik und digitale Sicherheit.",
+    "streakNotice": "Bleib bei deiner Lernserie",
+    "streakBody": "Du hast heute noch nicht gelernt. Eine kurze Wiederholung erhält deine Serie.",
+    "widgetName": "Lernen auf einen Blick",
+    "widgetDesc": "Tageslektion, Fortschritt und Kursübersicht.",
+    "quizLabel": "Wissensprüfungen",
+    "diagram": "Schaubild",
+    "records": "Einträge",
+    "hash": "Prüfsumme",
+    "network": "Netzwerk",
+    "private": "Privat",
+    "public": "Öffentlich",
+    "verify": "Prüfen",
+    "protect": "Schützen",
+    "pause": "Innehalten",
+    "read": "Lesen",
+    "reviewed": "Wiederholung gespeichert",
+    "recordReview": "Heutige Wiederholung speichern",
+    "exitQuiz": "Quiz verlassen?",
+    "exitBody": "Antworten dieses Versuchs gehen verloren. Abgeschlossene Lektionen bleiben gespeichert.",
+    "leave": "Verlassen",
+    "cancel": "Weiterlernen",
+    "error": "Bitte prüfen",
+    "pdfError": "Das PDF konnte nicht erstellt werden. Versuche es erneut.",
+    "notAccredited": "Persönlicher Lernnachweis",
+    "best": "Bestes Ergebnis",
+    "courseMap": "Kursübersicht"
+  },
+  "lessons": [
+    {
+      "id": 0,
+      "level": 0,
+      "title": "Ein gemeinsamer Datensatz",
+      "paragraphs": [
+        "Eine Blockchain ist ein gemeinsamer Datensatz eines Netzwerks. Einträge werden in Blöcken gebündelt. Ein neuer Block verweist auf einen früheren und bildet so einen geordneten Verlauf, den Teilnehmende prüfen können.",
+        "Kopien können auf vielen Computern liegen. Das verringert die Abhängigkeit von einer Stelle, beweist aber nicht, dass jede eingetragene Behauptung über die reale Welt stimmt."
+      ],
+      "takeaway": "Ein gemeinsamer Verlauf braucht Regeln und sorgfältige Prüfung.",
+      "diagram": "chain",
+      "questions": [
+        {
+          "id": 0,
+          "prompt": "Was ordnet eine Blockchain?",
+          "options": [
+            "Einen verknüpften Verlauf von Einträgen",
+            "Eine Liste privater Passwörter",
+            "Nur Fotos"
+          ],
+          "answer": 0,
+          "explanation": "Blöcke verknüpfen Einträge zu einem geordneten Verlauf."
+        },
+        {
+          "id": 1,
+          "prompt": "Wird eine gespeicherte Behauptung automatisch wahr?",
+          "options": [
+            "Ja, immer",
+            "Nein, die Eingabe kann falsch sein",
+            "Nur nachts"
+          ],
+          "answer": 1,
+          "explanation": "Ein Netzwerk kann sich auf Daten einigen, ohne deren Wahrheitsgehalt zu prüfen."
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "level": 0,
+      "title": "Hashes verbinden Blöcke",
+      "paragraphs": [
+        "Eine Hashfunktion erzeugt aus Daten eine Prüfsumme fester Größe. Dieselbe Eingabe ergibt dieselbe Prüfsumme. Eine kleine Änderung erzeugt normalerweise ein stark anderes Ergebnis. Hashing ist keine Verschlüsselung; der Ursprungstext lässt sich daraus nicht wiederherstellen.",
+        "Ein Block kann den Hash des vorherigen Blocks enthalten. Geänderte alte Daten verändern die Prüfsumme und unterbrechen die nächste Verknüpfung. Netzwerkregeln bestimmen den gültigen Verlauf; Hashes verhindern allein nicht jeden Angriff."
+      ],
+      "takeaway": "Ein Hash macht Änderungen erkennbar. Er verbirgt keine Daten.",
+      "diagram": "hash",
+      "questions": [
+        {
+          "id": 2,
+          "prompt": "Wozu dient ein Hash?",
+          "options": [
+            "Änderungen erkennen",
+            "Ein vergessenes Passwort wiederherstellen",
+            "Alle öffentlichen Einträge verbergen"
+          ],
+          "answer": 0,
+          "explanation": "Der Vergleich von Prüfsummen hilft, Änderungen zu erkennen."
+        },
+        {
+          "id": 3,
+          "prompt": "Ist Hashing dasselbe wie Verschlüsselung?",
+          "options": [
+            "Ja",
+            "Nur bei großen Dateien",
+            "Nein"
+          ],
+          "answer": 2,
+          "explanation": "Verschlüsselung lässt sich mit einem Schlüssel umkehren; Hashing nicht."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "level": 0,
+      "title": "Einigung ohne zentrale Stelle",
+      "paragraphs": [
+        "Konsens beschreibt, wie sich Netzwerkteilnehmende auf einen gültigen Verlauf einigen. Knoten prüfen etwa Signaturen und Übertragungen, bevor sie neue Einträge annehmen. Netzwerke verwenden unterschiedliche Verfahren.",
+        "Manche Verfahren nutzen Rechenarbeit, andere gebundene Netzwerkwerte und Regeln für Validierende. Kein Verfahren beseitigt alle Risiken. Störungen, konzentrierte Kontrolle und Softwarefehler können die Einigung beeinflussen."
+      ],
+      "takeaway": "Konsens ist Einigung nach Regeln, kein Beweis allgemeiner Wahrheit.",
+      "diagram": "network",
+      "questions": [
+        {
+          "id": 4,
+          "prompt": "Was prüft ein Knoten?",
+          "options": [
+            "Die Beliebtheit einer App",
+            "Ob Einträge den Netzwerkregeln entsprechen",
+            "Dein Hintergrundbild"
+          ],
+          "answer": 1,
+          "explanation": "Knoten prüfen Einträge anhand ihrer Regeln."
+        },
+        {
+          "id": 5,
+          "prompt": "Beseitigt Konsens jedes Risiko?",
+          "options": [
+            "Nein",
+            "Ja",
+            "Nur bei einem grünen Logo"
+          ],
+          "answer": 0,
+          "explanation": "Risiken durch Software, Kontrolle und Verbindung bleiben bestehen."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "level": 0,
+      "title": "Transaktionen und Bestätigung",
+      "paragraphs": [
+        "Eine Transaktion ist eine signierte Anfrage zur Änderung des Datensatzes. Das Netzwerk prüft sie und nimmt sie eventuell in einen Block auf. Absenden ist keine Bestätigung. Eine offene Anfrage kann warten, scheitern oder nach Netzwerkregeln ersetzt werden.",
+        "Gebühren bezahlen begrenzte Netzwerkressourcen und schwanken mit der Nachfrage. Eine Bestätigung belegt die Aufnahme. Manche Netzwerke benötigen weitere Zeit oder Blöcke, bevor ein Ergebnis als endgültig gilt. Übertragungen sind nicht immer sofort oder umkehrbar."
+      ],
+      "takeaway": "Prüfe Netzwerk, Ziel und Endgültigkeit einer Übertragung.",
+      "diagram": "chain",
+      "questions": [
+        {
+          "id": 6,
+          "prompt": "Ist Absenden dasselbe wie endgültige Bestätigung?",
+          "options": [
+            "Ja",
+            "Nein",
+            "Nur auf einem Tablet"
+          ],
+          "answer": 1,
+          "explanation": "Eine abgesendete Anfrage kann offen bleiben oder scheitern."
+        },
+        {
+          "id": 7,
+          "prompt": "Warum ändern sich Netzwerkgebühren?",
+          "options": [
+            "Begrenzte Ressourcen und wechselnde Nachfrage",
+            "Bildschirmhelligkeit",
+            "Name der App"
+          ],
+          "answer": 0,
+          "explanation": "Die Ressourcen sind begrenzt und die Nachfrage schwankt."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "level": 1,
+      "title": "Öffentliche und private Schlüssel",
+      "paragraphs": [
+        "Ein privater Schlüssel autorisiert digitale Signaturen. Ein öffentlicher Schlüssel hilft bei ihrer Prüfung. Eine Adresse ist ein nach Netzwerkregeln abgeleitetes Ziel und nicht unbedingt mit dem öffentlichen Schlüssel identisch.",
+        "Eine Signatur belegt Schlüsselkontrolle für eine Nachricht, nicht Vertrauenswürdigkeit. Gib private Schlüssel nie in Nachrichten oder Support-Chats ein. Eine geteilte Adresse kann Aktivitäten sichtbar machen; öffentlich bedeutet nicht anonym."
+      ],
+      "takeaway": "Private Schlüssel bleiben geheim. Prüfe, was eine Signatur erlaubt.",
+      "diagram": "keys",
+      "questions": [
+        {
+          "id": 8,
+          "prompt": "Welcher Schlüssel muss geheim bleiben?",
+          "options": [
+            "Der öffentliche Schlüssel",
+            "Der private Schlüssel",
+            "Eine Lektionsnummer"
+          ],
+          "answer": 1,
+          "explanation": "Ein privater Schlüssel kann Aktionen autorisieren."
+        },
+        {
+          "id": 9,
+          "prompt": "Beweist eine gültige Signatur Ehrlichkeit?",
+          "options": [
+            "Ja",
+            "Nein",
+            "Nur werktags"
+          ],
+          "answer": 1,
+          "explanation": "Sie belegt Schlüsselkontrolle für eine Nachricht, keine Ehrlichkeit."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "level": 1,
+      "title": "Was eine Wallet verwaltet",
+      "paragraphs": [
+        "Eine Wallet verwaltet Schlüssel und bereitet Anfragen vor. Digitale Werte sind im Netzwerkdatensatz abgebildet; sie liegen nicht als Dateien in der Wallet-App. Der angezeigte Bestand hängt vom Netzwerk und der Datenquelle ab.",
+        "Bei eigener Verwahrung kontrollierst du Schlüssel und Wiederherstellung. Bei einem Verwahrdienst kontrolliert der Dienst die Schlüssel und Zugangsregeln. Hardware-Wallets isolieren Schlüsselvorgänge, schützen aber nicht vor unbedacht bestätigten schädlichen Anfragen."
+      ],
+      "takeaway": "Kläre, wer Schlüssel kontrolliert und was jede Freigabe erlaubt.",
+      "diagram": "keys",
+      "questions": [
+        {
+          "id": 10,
+          "prompt": "Was verwaltet eine Wallet hauptsächlich?",
+          "options": [
+            "Schlüssel und Anfragen",
+            "Physische Münzen",
+            "Alle Netzwerkcomputer"
+          ],
+          "answer": 0,
+          "explanation": "Eine Wallet verwaltet Schlüssel und bereitet Netzwerkanfragen vor."
+        },
+        {
+          "id": 11,
+          "prompt": "Wer kontrolliert bei einem Verwahrdienst die Schlüssel?",
+          "options": [
+            "Alle Besucher",
+            "Der Dienst",
+            "Der Telefonhersteller"
+          ],
+          "answer": 1,
+          "explanation": "Der Dienst kontrolliert die Schlüssel und Zugangsregeln."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "level": 1,
+      "title": "Wiederherstellung ohne Offenlegung",
+      "paragraphs": [
+        "Eine Wiederherstellungsphrase kann den Zugriff auf Schlüssel in kompatiblen Wallets wiederherstellen. Wer sie kennt, kann Kontrolle erlangen. Bewahre sie privat und dauerhaft auf, fern von Onlineformularen, Kameras, Chats und unsicherem Cloudspeicher.",
+        "Prüfe die Anleitung vor einem Notfall. Übe in dieser App nie mit einer echten Phrase. Eine verlorene Phrase ist eventuell nicht wiederherstellbar; eine kopierte wird nicht wieder geheim. Folge offiziellen Anleitungen für Wiederherstellung und Umzug."
+      ],
+      "takeaway": "Seriöser Support benötigt deine Wiederherstellungsphrase nicht.",
+      "diagram": "shield",
+      "questions": [
+        {
+          "id": 12,
+          "prompt": "Wo gehört eine Wiederherstellungsphrase hinein?",
+          "options": [
+            "In jedes Supportformular",
+            "Nur in einen geprüften kompatiblen Wiederherstellungsablauf",
+            "In ein öffentliches Profil"
+          ],
+          "answer": 1,
+          "explanation": "Nutze nur einen geprüften Ablauf, keinen Chat oder ein öffentliches Formular."
+        },
+        {
+          "id": 13,
+          "prompt": "Kann eine kopierte Phrase wieder geheim werden?",
+          "options": [
+            "Ja, durch Löschen einer Nachricht",
+            "Ja, durch Umbenennen der Wallet",
+            "Nein"
+          ],
+          "answer": 2,
+          "explanation": "Andere können Kopien behalten, auch nach dem Löschen einer Nachricht."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "level": 1,
+      "title": "Netzwerke und Ziele",
+      "paragraphs": [
+        "Eine Adresse muss zum vorgesehenen Netzwerk und Ziel passen. Ähnlich aussehende Formate garantieren keine Kompatibilität. Ein nicht unterstütztes Netzwerk kann die Wiederherstellung erschweren oder unmöglich machen.",
+        "Schadsoftware kann kopierte Adressen ersetzen. Vergleiche das vollständige Ziel auf einem vertrauenswürdigen Bildschirm und prüfe das Netzwerk unabhängig. Folge offiziellen Anleitungen realer Dienste; dieser Kurs verlangt keine Übertragung."
+      ],
+      "takeaway": "Ein bekanntes Adressformat beweist nicht das richtige Netzwerk.",
+      "diagram": "network",
+      "questions": [
+        {
+          "id": 14,
+          "prompt": "Beweisen ähnliche Adressformate Kompatibilität?",
+          "options": [
+            "Nein",
+            "Ja",
+            "Nur kurze Adressen"
+          ],
+          "answer": 0,
+          "explanation": "Verschiedene Netzwerke können ähnliche Formate verwenden."
+        },
+        {
+          "id": 15,
+          "prompt": "Was prüfst du nach dem Einfügen einer Adresse?",
+          "options": [
+            "Nur das erste Zeichen",
+            "Das vollständige Ziel und Netzwerk",
+            "Nur die Farbe der App"
+          ],
+          "answer": 1,
+          "explanation": "Eine manipulierte Zwischenablage kann das Ziel verändern."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "level": 2,
+      "title": "Phishing erkennen",
+      "paragraphs": [
+        "Phishing ahmt vertrauenswürdige Dienste nach, um Geheimnisse oder schädliche Freigaben zu erhalten. Dringende Nachrichten, unerwartete Anhänge und Fragen nach der Wiederherstellungsphrase sind Warnzeichen. Ein professioneller Auftritt beweist keine Echtheit.",
+        "Öffne einen Dienst über eine bekannte gespeicherte Adresse oder eine unabhängig geprüfte offizielle Quelle. Lies die gesamte Domain. Folge einer Nachricht nicht allein deshalb, weil sie behauptet, dein Konto sei gefährdet. Halte inne und prüfe über einen anderen Kanal."
+      ],
+      "takeaway": "Dringlichkeit ist ein Anlass, langsamer zu werden und zu prüfen.",
+      "diagram": "shield",
+      "questions": [
+        {
+          "id": 16,
+          "prompt": "Support verlangt deine Wiederherstellungsphrase. Was nun?",
+          "options": [
+            "Sofort senden",
+            "Stoppen und unabhängig prüfen",
+            "Öffentlich posten"
+          ],
+          "answer": 1,
+          "explanation": "Teile die Wiederherstellungsphrase nicht mit dem Support."
+        },
+        {
+          "id": 17,
+          "prompt": "Beweist eine professionelle Seite Echtheit?",
+          "options": [
+            "Ja",
+            "Nein",
+            "Nur mit Animation"
+          ],
+          "answer": 1,
+          "explanation": "Aussehen und Logos lassen sich kopieren."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "level": 2,
+      "title": "Vor der Freigabe lesen",
+      "paragraphs": [
+        "Smart Contracts sind Programme, die nach Netzwerkregeln ausgeführt werden. Eine Wallet-Abfrage kann eine Signatur, eine Übertragung oder die Erlaubnis zur Nutzung von Werten verlangen. Auch ohne sofortige Übertragung kann eine Aktion Folgen haben.",
+        "Prüfe Netzwerk, Vertrag, Empfänger und Umfang. Vermeide unbegrenzte Freigaben, die du nicht verstehst. Eine Prüfung verringert manche Unsicherheit, garantiert aber keine Sicherheit. Lehne unklare Abfragen ab und lies geprüfte Dokumentation."
+      ],
+      "takeaway": "Eine Signatur kann mehr erlauben als eine Anmeldung.",
+      "diagram": "shield",
+      "questions": [
+        {
+          "id": 18,
+          "prompt": "Kann eine Freigabe ohne sofortige Übertragung wichtig sein?",
+          "options": [
+            "Nein",
+            "Ja",
+            "Nur im Browser"
+          ],
+          "answer": 1,
+          "explanation": "Berechtigungen können spätere Aktionen ermöglichen."
+        },
+        {
+          "id": 19,
+          "prompt": "Was tust du bei einer unklaren Abfrage?",
+          "options": [
+            "Zum Ausprobieren bestätigen",
+            "Den privaten Schlüssel teilen",
+            "Ablehnen und prüfen"
+          ],
+          "answer": 2,
+          "explanation": "Lehne unklare Anfragen ab und nutze vertrauenswürdige Dokumentation."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "level": 2,
+      "title": "Eine sichere Routine",
+      "paragraphs": [
+        "Halte Betriebssystem und vertrauenswürdige Apps aktuell. Nutze einen starken Gerätecode und nach Möglichkeit Passkeys oder Sicherheitsschlüssel. Lade Software aus geprüften Quellen und kontrolliere Berechtigungen.",
+        "Trenne Lernen vom Umgang mit realen Werten. Bewahre Wiederherstellungsmaterial offline auf, prüfe Ziele und halte vor Signaturen inne. Kein Werkzeug macht alles sicher. Eine schriftliche Checkliste hilft auch unter Zeitdruck."
+      ],
+      "takeaway": "Gute Sicherheit ist ein wiederholbarer Ablauf, kein einzelnes Produkt.",
+      "diagram": "shield",
+      "questions": [
+        {
+          "id": 20,
+          "prompt": "Welche Gewohnheit verbessert Gerätesicherheit?",
+          "options": [
+            "Updates ignorieren",
+            "Geprüfte Software und Updates nutzen",
+            "Den Gerätecode teilen"
+          ],
+          "answer": 1,
+          "explanation": "Updates und geprüfte Software verringern häufige Risiken."
+        },
+        {
+          "id": 21,
+          "prompt": "Was hilft bei dringenden Anfragen?",
+          "options": [
+            "Prüfungen überspringen",
+            "Eine ruhige Prüfcheckliste",
+            "Sofort Geheimnisse senden"
+          ],
+          "answer": 1,
+          "explanation": "Eine Checkliste unterstützt gleichbleibende Entscheidungen unter Druck."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "level": 2,
+      "title": "Auf einen Verdacht reagieren",
+      "paragraphs": [
+        "Stoppe bei einer verdächtigen Anfrage die Interaktion. Teile keine weiteren Geheimnisse und bestätige keine zweite Anfrage zur angeblichen Reparatur. Notiere nicht geheime Angaben wie Zeit, öffentliche Transaktionskennung und Domain.",
+        "Nutze ein sauberes Gerät und unabhängig geprüften offiziellen Support oder Dokumentation. Befolge bei offengelegten Schlüsseln die offizielle Anleitung zum Umzug. Hilfsangebote, die Geheimnisse oder Vorauszahlungen verlangen, können weiteren Schaden verursachen. Ein Erfolg ist nie garantiert."
+      ],
+      "takeaway": "Stoppen, sicher dokumentieren und nächste Schritte unabhängig prüfen.",
+      "diagram": "shield",
+      "questions": [
+        {
+          "id": 22,
+          "prompt": "Was tust du zuerst nach einer verdächtigen Freigabe?",
+          "options": [
+            "Eine Reparaturanfrage bestätigen",
+            "Interaktion stoppen",
+            "Die Wiederherstellungsphrase teilen"
+          ],
+          "answer": 1,
+          "explanation": "Das Stoppen begrenzt weitere Gefährdung."
+        },
+        {
+          "id": 23,
+          "prompt": "Welche Angabe kannst du für die Untersuchung notieren?",
+          "options": [
+            "Einen privaten Schlüssel",
+            "Eine Wiederherstellungsphrase",
+            "Eine öffentliche Transaktionskennung"
+          ],
+          "answer": 2,
+          "explanation": "Eine öffentliche Kennung hilft bei der Prüfung, ohne Geheimnisse preiszugeben."
+        }
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "id": 0,
+      "title": "Blockchain",
+      "definition": "Ein Verlauf aus verknüpften Blöcken nach Netzwerkregeln."
+    },
+    {
+      "id": 1,
+      "title": "Block",
+      "definition": "Eine Gruppe von Einträgen mit möglichem Verweis auf einen früheren Block."
+    },
+    {
+      "id": 2,
+      "title": "Hash",
+      "definition": "Eine Prüfsumme fester Größe; keine umkehrbare Verschlüsselung."
+    },
+    {
+      "id": 3,
+      "title": "Knoten",
+      "definition": "Ein Computer, der an einem Netzwerk teilnimmt und Regeln prüft."
+    },
+    {
+      "id": 4,
+      "title": "Konsens",
+      "definition": "Das Verfahren zur Einigung auf einen gültigen gemeinsamen Verlauf."
+    },
+    {
+      "id": 5,
+      "title": "Transaktion",
+      "definition": "Eine signierte Anfrage zur Änderung des Netzwerkdatensatzes."
+    },
+    {
+      "id": 6,
+      "title": "Bestätigung",
+      "definition": "Beleg der Aufnahme einer Transaktion; Endgültigkeitsregeln variieren."
+    },
+    {
+      "id": 7,
+      "title": "Netzwerkgebühr",
+      "definition": "Eine Gebühr für begrenzte Netzwerkressourcen."
+    },
+    {
+      "id": 8,
+      "title": "Privater Schlüssel",
+      "definition": "Geheime Daten zum Autorisieren digitaler Signaturen."
+    },
+    {
+      "id": 9,
+      "title": "Öffentlicher Schlüssel",
+      "definition": "Daten zur Prüfung einer Signatur des passenden privaten Schlüssels."
+    },
+    {
+      "id": 10,
+      "title": "Adresse",
+      "definition": "Ein nach den Regeln eines Netzwerks abgeleitetes Ziel."
+    },
+    {
+      "id": 11,
+      "title": "Digitale Signatur",
+      "definition": "Nachweis der Schlüsselkontrolle für eine Nachricht, nicht von Ehrlichkeit."
+    },
+    {
+      "id": 12,
+      "title": "Wallet",
+      "definition": "Ein Werkzeug zur Schlüsselverwaltung und Vorbereitung von Netzwerkanfragen."
+    },
+    {
+      "id": 13,
+      "title": "Eigene Verwahrung",
+      "definition": "Du kontrollierst Schlüssel und Wiederherstellung selbst."
+    },
+    {
+      "id": 14,
+      "title": "Verwahrdienst",
+      "definition": "Ein Dienst kontrolliert Schlüssel und Zugangsregeln."
+    },
+    {
+      "id": 15,
+      "title": "Wiederherstellungsphrase",
+      "definition": "Geheime Wörter zur Schlüsselwiederherstellung in einer kompatiblen Wallet."
+    },
+    {
+      "id": 16,
+      "title": "Phishing",
+      "definition": "Täuschung zum Diebstahl von Geheimnissen oder für schädliche Freigaben."
+    },
+    {
+      "id": 17,
+      "title": "Smart Contract",
+      "definition": "Ein nach Netzwerkregeln ausgeführtes Programm."
+    },
+    {
+      "id": 18,
+      "title": "Berechtigung",
+      "definition": "Eine Freigabe, die spätere Aktionen erlauben kann; prüfe den Umfang."
+    },
+    {
+      "id": 19,
+      "title": "Endgültigkeit",
+      "definition": "Der Punkt, an dem Netzwerkregeln ein Ergebnis als endgültig ansehen."
+    }
+  ]
+}

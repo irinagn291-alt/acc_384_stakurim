@@ -1,0 +1,9 @@
+Stakurim 1.3.1 (build 1137) runs on iPhone and iPad with iOS or iPadOS 17.4 or later. The app opens on Course with all 12 lessons available and the final exam locked. No sign-in, onboarding or first-launch permission prompt is required. The course follows the system or per-app language preference and falls back to English.
+
+Review steps
+1. In Course, open any lesson, review its diagram and tap Check your understanding. Check an answer to see the correct choice and explanation. A score of 2 out of 2 completes the lesson. Failed attempts can be retried.
+2. Complete all 12 lessons, then open the final exam from Course or Certificate. Score at least 10 out of 12. In Certificate, optionally enter a name and tap Create & share PDF to open the system share sheet. The certificate records course completion and carries an educational-use disclaimer.
+3. In Glossary, search by term or definition. In Settings, enable a daily or streak reminder to test the local notification permission prompt for alerts and sounds. Both reminders start off. The streak reminder requires an active streak. Tapping a reminder opens the day's lesson. If permission is denied, Settings links to system settings.
+4. Use the system file picker in Settings to export or import progress as JSON. Import merges progress. Progress is stored locally. Settings mentions optional iCloud sync, which is inactive in this build.
+
+The bundled course works offline. WidgetKit widgets read progress and course language through the shared app group and open Course or the corresponding lesson. No camera, microphone, location, biometric or accessory permission is needed. Wallets, signatures and transactions are lesson topics only. The app has no wallet connection, transaction execution, token rewards, account service, analytics, ads or purchases.

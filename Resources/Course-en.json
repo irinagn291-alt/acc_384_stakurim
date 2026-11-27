@@ -1,0 +1,628 @@
+{
+  "language": "en",
+  "ui": {
+    "course": "Course",
+    "glossary": "Glossary",
+    "certificate": "Certificate",
+    "settings": "Settings",
+    "tagline": "Earn knowledge. Nothing else.",
+    "hero": "Understand blockchain.\nProtect your keys.",
+    "offline": "12 lessons · Always available offline",
+    "today": "TODAY’S LESSON",
+    "continue": "Continue learning",
+    "start": "Start lesson",
+    "review": "Review lesson",
+    "progress": "Course progress",
+    "streak": "Learning streak",
+    "days": "days",
+    "complete": "completed",
+    "level1": "01 / Foundations",
+    "level2": "02 / Keys & wallets",
+    "level3": "03 / Safety in practice",
+    "minute": "min read",
+    "takeaway": "Remember this",
+    "check": "Check your understanding",
+    "quiz": "Lesson quiz",
+    "exam": "Final exam",
+    "examDesc": "Complete all 12 lessons, then answer 12 questions. At least 10 correct answers unlock your certificate. You can retry freely.",
+    "locked": "Complete all lessons first",
+    "beginExam": "Begin exam",
+    "question": "Question",
+    "submit": "Check answer",
+    "next": "Next question",
+    "finish": "See results",
+    "correct": "Correct",
+    "incorrect": "Let’s review",
+    "passed": "Knowledge secured",
+    "retryTitle": "Keep learning",
+    "lessonPass": "You answered both questions correctly. This lesson is complete.",
+    "lessonFail": "Review the explanations and try again. Both answers must be correct to complete this lesson.",
+    "examPass": "Your certificate is ready. It records completion of this educational course.",
+    "examFail": "You need 10 of 12 correct answers. Review the lessons and try again at any time.",
+    "retry": "Try again",
+    "done": "Done",
+    "search": "Search terms",
+    "noResults": "No matching terms",
+    "searchHint": "Try a shorter word. All definitions are stored offline.",
+    "certTitle": "Certificate of completion",
+    "certCourse": "Blockchain & digital safety",
+    "certBody": "Completed 12 lessons and passed the final knowledge exam.",
+    "certDisclaimer": "Educational record only. No professional accreditation or financial qualification.",
+    "certName": "Name on certificate",
+    "learner": "Independent learner",
+    "sharePDF": "Create & share PDF",
+    "certLocked": "Build your knowledge, one lesson at a time.",
+    "certReady": "Your knowledge, documented.",
+    "reminders": "Learning reminders",
+    "reminderExplain": "Choose a daily lesson reminder. An evening reminder is scheduled only while your learning streak is active and you have not studied today. All reminders stay on this device.",
+    "daily": "Daily lesson",
+    "evening": "Protect my streak at 20:00",
+    "time": "Lesson time",
+    "allow": "Enable reminders",
+    "denied": "Notifications are disabled in system settings. Your lessons and progress still work.",
+    "openSettings": "Open system settings",
+    "cloud": "iCloud progress",
+    "cloudExplain": "Optionally sync completed lessons, best scores and study dates with your private iCloud database. Your certificate name stays on this device. Lessons never need a connection.",
+    "sync": "Sync now",
+    "cloudOff": "Saved on this device",
+    "cloudBusy": "Syncing progress…",
+    "cloudOK": "Progress synced with iCloud",
+    "cloudUnavailable": "iCloud is unavailable. Progress is safe here; try again after signing in or reconnecting.",
+    "saveError": "Storage could not be updated. Keep the app open and try again.",
+    "privacy": "Privacy & learning",
+    "privacyBody": "No ads, purchases, analytics or tracking. No wallet connection, transactions or investment recommendations. This app teaches technology and safety. Progress is stored locally; optional iCloud sync uses your private Apple account. The PDF is shared only when you choose.",
+    "language": "Language follows system settings",
+    "ready": "Lesson ready",
+    "notificationBody": "A few minutes for technology and digital safety.",
+    "streakNotice": "Keep your learning streak",
+    "streakBody": "You have not studied today. A short review keeps your streak going.",
+    "widgetName": "Learning at a glance",
+    "widgetDesc": "Today’s lesson, your progress and your course map.",
+    "quizLabel": "Lesson checks",
+    "diagram": "Visual explanation",
+    "records": "Records",
+    "hash": "Fingerprint",
+    "network": "Network",
+    "private": "Private",
+    "public": "Public",
+    "verify": "Verify",
+    "protect": "Protect",
+    "pause": "Pause",
+    "read": "Read",
+    "reviewed": "Review recorded",
+    "recordReview": "Record today’s review",
+    "exitQuiz": "Leave quiz?",
+    "exitBody": "Answers in this attempt will be lost. Completed lessons stay saved.",
+    "leave": "Leave",
+    "cancel": "Keep learning",
+    "error": "Something needs attention",
+    "pdfError": "The PDF could not be created. Please try again.",
+    "notAccredited": "Personal learning record",
+    "best": "Best result",
+    "courseMap": "Course map"
+  },
+  "lessons": [
+    {
+      "id": 0,
+      "level": 0,
+      "title": "A shared record",
+      "paragraphs": [
+        "A blockchain is a shared record maintained by a network. Records are grouped into blocks. A new block refers to an earlier block, creating an ordered history that participants can inspect.",
+        "Copies of the record can exist on many computers. This reduces reliance on one keeper, but a shared record does not prove that every real-world claim written into it is true."
+      ],
+      "takeaway": "A shared history still needs rules and careful verification.",
+      "diagram": "chain",
+      "questions": [
+        {
+          "id": 0,
+          "prompt": "What does a blockchain organize?",
+          "options": [
+            "A linked history of records",
+            "A list of private passwords",
+            "Only photographs"
+          ],
+          "answer": 0,
+          "explanation": "Blocks link records into an ordered history."
+        },
+        {
+          "id": 1,
+          "prompt": "Does a recorded claim become true automatically?",
+          "options": [
+            "Yes, always",
+            "No, the input can be false",
+            "Only at night"
+          ],
+          "answer": 1,
+          "explanation": "A network can agree on recorded data without verifying its real-world truth."
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "level": 0,
+      "title": "Hashes connect the blocks",
+      "paragraphs": [
+        "A hash function turns data into a fixed-size fingerprint. The same input produces the same fingerprint. A tiny change normally creates a very different result. A hash is not encryption and cannot be used to recover the original text.",
+        "A block can include the previous block’s hash. Changing old data changes its fingerprint and breaks the following link. Network rules determine which history is accepted; hashes alone do not prevent every attack."
+      ],
+      "takeaway": "A hash helps detect changes. It does not hide information.",
+      "diagram": "hash",
+      "questions": [
+        {
+          "id": 2,
+          "prompt": "What is a hash useful for?",
+          "options": [
+            "Detecting data changes",
+            "Recovering a forgotten password",
+            "Hiding all public records"
+          ],
+          "answer": 0,
+          "explanation": "Comparing fingerprints helps detect changed data."
+        },
+        {
+          "id": 3,
+          "prompt": "Is hashing the same as encryption?",
+          "options": [
+            "Yes",
+            "Only for large files",
+            "No"
+          ],
+          "answer": 2,
+          "explanation": "Encryption is designed to be reversible with a key; hashing is not."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "level": 0,
+      "title": "Agreement without a single keeper",
+      "paragraphs": [
+        "Consensus is the process by which network participants agree on a valid history. Nodes check rules such as valid signatures and valid transfers before accepting new records. Different networks use different methods.",
+        "Some methods use computational work; others use locked network assets and validator rules. No method removes every risk. Network disruption, concentrated control and software errors can affect agreement."
+      ],
+      "takeaway": "Consensus is agreement under rules, not proof of universal truth.",
+      "diagram": "network",
+      "questions": [
+        {
+          "id": 4,
+          "prompt": "What does a node check?",
+          "options": [
+            "The popularity of an app",
+            "Whether records follow network rules",
+            "Your phone wallpaper"
+          ],
+          "answer": 1,
+          "explanation": "Nodes validate records against the rules they run."
+        },
+        {
+          "id": 5,
+          "prompt": "Does consensus remove every risk?",
+          "options": [
+            "No",
+            "Yes",
+            "Only when a logo is green"
+          ],
+          "answer": 0,
+          "explanation": "Software, control and connectivity risks remain."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "level": 0,
+      "title": "Transactions and confirmation",
+      "paragraphs": [
+        "A transaction is a signed request to change the record. A network checks it and may include it in a block. Submission is not the same as confirmation. A pending request can wait, fail or be replaced according to network rules.",
+        "Fees pay for limited network resources and vary by network demand. A confirmation is evidence of inclusion. Some networks need more time or additional blocks before the result is considered final. Never promise instant or reversible transfers."
+      ],
+      "takeaway": "Check the network, destination and finality before relying on a transfer.",
+      "diagram": "chain",
+      "questions": [
+        {
+          "id": 6,
+          "prompt": "Is submission the same as final confirmation?",
+          "options": [
+            "Yes",
+            "No",
+            "Only on a tablet"
+          ],
+          "answer": 1,
+          "explanation": "A submitted request can remain pending or fail."
+        },
+        {
+          "id": 7,
+          "prompt": "Why can network fees change?",
+          "options": [
+            "Limited resources and changing demand",
+            "Your screen brightness",
+            "The name of the app"
+          ],
+          "answer": 0,
+          "explanation": "Network resources are limited and demand changes."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "level": 1,
+      "title": "Public and private keys",
+      "paragraphs": [
+        "A private key authorizes digital signatures. A public key helps verify those signatures. An address is a network-specific destination derived through that network’s rules; it is not necessarily identical to a public key.",
+        "A signature proves control of a key for a particular message, not that the sender is trustworthy. Never enter a private key into a message or support chat. Sharing an address can also reveal activity, so public does not mean anonymous."
+      ],
+      "takeaway": "Keep private keys secret. Verify what a signature authorizes.",
+      "diagram": "keys",
+      "questions": [
+        {
+          "id": 8,
+          "prompt": "Which key must stay secret?",
+          "options": [
+            "The public key",
+            "The private key",
+            "A lesson number"
+          ],
+          "answer": 1,
+          "explanation": "A private key can authorize actions."
+        },
+        {
+          "id": 9,
+          "prompt": "Does a valid signature prove someone is honest?",
+          "options": [
+            "Yes",
+            "No",
+            "Only on weekdays"
+          ],
+          "answer": 1,
+          "explanation": "It demonstrates key control for a message, not personal trustworthiness."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "level": 1,
+      "title": "What a wallet really holds",
+      "paragraphs": [
+        "A wallet is a tool that handles keys and prepares requests. Digital assets are represented in the network’s record; they are not files stored inside the wallet app. A wallet’s displayed balance depends on the network and its data source.",
+        "With self-custody, you control keys and recovery. With a custodial service, the service controls keys and sets access rules. Hardware wallets can isolate key operations, but cannot protect you from approving a harmful request you did not understand."
+      ],
+      "takeaway": "Know who controls the keys and what each approval allows.",
+      "diagram": "keys",
+      "questions": [
+        {
+          "id": 10,
+          "prompt": "What does a wallet mainly handle?",
+          "options": [
+            "Keys and requests",
+            "Physical coins",
+            "All network computers"
+          ],
+          "answer": 0,
+          "explanation": "A wallet handles keys and prepares network requests."
+        },
+        {
+          "id": 11,
+          "prompt": "Who controls keys in a custodial service?",
+          "options": [
+            "Every visitor",
+            "The service",
+            "The phone manufacturer"
+          ],
+          "answer": 1,
+          "explanation": "The service controls the keys and access rules."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "level": 1,
+      "title": "Recovery without exposure",
+      "paragraphs": [
+        "A recovery phrase can restore access to keys in compatible wallets. Anyone who obtains it may gain control. Write it down in a private, durable way and keep it away from online forms, cameras, chats and untrusted cloud storage.",
+        "Check recovery instructions before you need them. Never practise with a real phrase in this app. A lost phrase may be unrecoverable; a copied phrase cannot be made secret again. Follow your wallet’s official recovery and migration guidance."
+      ],
+      "takeaway": "A legitimate support conversation does not require your recovery phrase.",
+      "diagram": "shield",
+      "questions": [
+        {
+          "id": 12,
+          "prompt": "Where should a recovery phrase be entered?",
+          "options": [
+            "Any support form",
+            "Only a verified compatible recovery flow",
+            "A public profile"
+          ],
+          "answer": 1,
+          "explanation": "Use a verified recovery flow, never a chat or public form."
+        },
+        {
+          "id": 13,
+          "prompt": "Can a copied recovery phrase become secret again?",
+          "options": [
+            "Yes, by deleting a message",
+            "Yes, by renaming the wallet",
+            "No"
+          ],
+          "answer": 2,
+          "explanation": "Others may retain copies even after a message is deleted."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "level": 1,
+      "title": "Networks and destinations",
+      "paragraphs": [
+        "An address must match the intended network and destination. Similar-looking address formats do not guarantee compatibility. Sending on an unsupported network can make recovery difficult or impossible.",
+        "Malware can replace a copied address. Compare the full destination on a trusted screen and confirm the network independently. If using a real service, follow its official instructions; this course never asks you to make a transfer."
+      ],
+      "takeaway": "A familiar address format is not proof of the right network.",
+      "diagram": "network",
+      "questions": [
+        {
+          "id": 14,
+          "prompt": "Do similar address formats prove compatibility?",
+          "options": [
+            "No",
+            "Yes",
+            "Only if they are short"
+          ],
+          "answer": 0,
+          "explanation": "Different networks may use similar address formats."
+        },
+        {
+          "id": 15,
+          "prompt": "What should you check after pasting an address?",
+          "options": [
+            "Only the first character",
+            "The full destination and network",
+            "Only the app color"
+          ],
+          "answer": 1,
+          "explanation": "Clipboard replacement can change the destination."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "level": 2,
+      "title": "Spot the phishing request",
+      "paragraphs": [
+        "Phishing imitates a trusted service to steal secrets or get harmful approval. Urgent messages, surprise attachments and requests for recovery phrases are warning signs. A polished page or familiar logo is not proof of authenticity.",
+        "Open a service through a known saved address or independently verified official source. Read the full domain carefully. Do not follow a message’s instructions simply because it claims your account is at risk. Pause and verify through another channel."
+      ],
+      "takeaway": "Urgency is a reason to slow down and verify.",
+      "diagram": "shield",
+      "questions": [
+        {
+          "id": 16,
+          "prompt": "A support message asks for your recovery phrase. What next?",
+          "options": [
+            "Send it quickly",
+            "Stop and verify independently",
+            "Post it publicly"
+          ],
+          "answer": 1,
+          "explanation": "A recovery phrase must not be shared with support."
+        },
+        {
+          "id": 17,
+          "prompt": "Does a professional-looking page prove authenticity?",
+          "options": [
+            "Yes",
+            "No",
+            "Only if it has animation"
+          ],
+          "answer": 1,
+          "explanation": "Appearance and logos can be copied."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "level": 2,
+      "title": "Read before you approve",
+      "paragraphs": [
+        "Smart contracts are programs executed under network rules. A wallet prompt can request a signature, a transfer or permission for a contract to use assets. These actions can have different consequences even when no immediate transfer is shown.",
+        "Inspect the network, contract, recipient and permission scope. Avoid unlimited permissions you do not understand. An audit reduces some uncertainty but does not guarantee safety. If a prompt is unclear, reject it and consult verified documentation."
+      ],
+      "takeaway": "A signature can authorize consequences beyond logging in.",
+      "diagram": "shield",
+      "questions": [
+        {
+          "id": 18,
+          "prompt": "Can an approval matter without an immediate transfer?",
+          "options": [
+            "No",
+            "Yes",
+            "Only in a browser"
+          ],
+          "answer": 1,
+          "explanation": "Permissions can enable later actions."
+        },
+        {
+          "id": 19,
+          "prompt": "What should you do with an unclear prompt?",
+          "options": [
+            "Approve to see what happens",
+            "Share your private key",
+            "Reject it and verify"
+          ],
+          "answer": 2,
+          "explanation": "Reject unclear requests and consult trusted documentation."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "level": 2,
+      "title": "Build a safer routine",
+      "paragraphs": [
+        "Keep your operating system and trusted apps updated. Use a strong device passcode and account protection such as passkeys or a security key where supported. Download software from verified sources and review permissions.",
+        "Separate learning from real asset handling. Keep recovery material offline, verify destinations and pause before signing. No tool makes every action safe. A simple written checklist helps you repeat careful steps even when a message feels urgent."
+      ],
+      "takeaway": "Good security is a repeatable process, not a single product.",
+      "diagram": "shield",
+      "questions": [
+        {
+          "id": 20,
+          "prompt": "Which habit improves device security?",
+          "options": [
+            "Ignoring updates",
+            "Using verified software and updates",
+            "Sharing your passcode"
+          ],
+          "answer": 1,
+          "explanation": "Updates and verified software reduce common risks."
+        },
+        {
+          "id": 21,
+          "prompt": "What helps during an urgent request?",
+          "options": [
+            "Skipping checks",
+            "A calm verification checklist",
+            "Sending secrets immediately"
+          ],
+          "answer": 1,
+          "explanation": "A checklist supports consistent decisions under pressure."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "level": 2,
+      "title": "Respond to a suspected incident",
+      "paragraphs": [
+        "If you suspect a harmful request, stop further interaction. Do not send more secrets or approve a second request to “fix” the first. Record non-secret details such as the time, public transaction identifier and website domain.",
+        "Use a clean device and independently verified official support or documentation. For exposed keys or recovery material, follow the wallet’s official migration guidance. Recovery offers that demand secrets or advance payment can cause further harm. Outcomes are never guaranteed."
+      ],
+      "takeaway": "Stop, document safely, verify the next step independently.",
+      "diagram": "shield",
+      "questions": [
+        {
+          "id": 22,
+          "prompt": "What should you do first after a suspicious approval?",
+          "options": [
+            "Approve another repair request",
+            "Stop interacting",
+            "Share the recovery phrase"
+          ],
+          "answer": 1,
+          "explanation": "Stopping interaction limits further exposure."
+        },
+        {
+          "id": 23,
+          "prompt": "Which detail is safe to record for investigation?",
+          "options": [
+            "A private key",
+            "A recovery phrase",
+            "A public transaction identifier"
+          ],
+          "answer": 2,
+          "explanation": "A public identifier can help investigation without revealing a secret."
+        }
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "id": 0,
+      "title": "Blockchain",
+      "definition": "A history of records linked in blocks and maintained under network rules."
+    },
+    {
+      "id": 1,
+      "title": "Block",
+      "definition": "A group of records that can reference an earlier block."
+    },
+    {
+      "id": 2,
+      "title": "Hash",
+      "definition": "A fixed-size fingerprint of data; not reversible encryption."
+    },
+    {
+      "id": 3,
+      "title": "Node",
+      "definition": "A computer participating in a network and checking its rules."
+    },
+    {
+      "id": 4,
+      "title": "Consensus",
+      "definition": "How participants agree on a valid shared history."
+    },
+    {
+      "id": 5,
+      "title": "Transaction",
+      "definition": "A signed request to update a network’s record."
+    },
+    {
+      "id": 6,
+      "title": "Confirmation",
+      "definition": "Evidence that a transaction was included; finality rules vary."
+    },
+    {
+      "id": 7,
+      "title": "Network fee",
+      "definition": "A charge for using limited network resources."
+    },
+    {
+      "id": 8,
+      "title": "Private key",
+      "definition": "Secret material used to authorize digital signatures."
+    },
+    {
+      "id": 9,
+      "title": "Public key",
+      "definition": "Information used to verify a signature made with the matching private key."
+    },
+    {
+      "id": 10,
+      "title": "Address",
+      "definition": "A destination derived according to a particular network’s rules."
+    },
+    {
+      "id": 11,
+      "title": "Digital signature",
+      "definition": "Proof of key control for a message, not proof of honesty."
+    },
+    {
+      "id": 12,
+      "title": "Wallet",
+      "definition": "A tool for handling keys and preparing network requests."
+    },
+    {
+      "id": 13,
+      "title": "Self-custody",
+      "definition": "An arrangement where you control keys and recovery."
+    },
+    {
+      "id": 14,
+      "title": "Custodial service",
+      "definition": "A service controlling keys and setting account access rules."
+    },
+    {
+      "id": 15,
+      "title": "Recovery phrase",
+      "definition": "Secret words that can restore keys in a compatible wallet."
+    },
+    {
+      "id": 16,
+      "title": "Phishing",
+      "definition": "Impersonation intended to steal secrets or obtain harmful approval."
+    },
+    {
+      "id": 17,
+      "title": "Smart contract",
+      "definition": "A program executed under a network’s rules."
+    },
+    {
+      "id": 18,
+      "title": "Permission",
+      "definition": "An authorization that may enable later actions; inspect its scope."
+    },
+    {
+      "id": 19,
+      "title": "Finality",
+      "definition": "The point at which network rules consider a result settled."
+    }
+  ]
+}
