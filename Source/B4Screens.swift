@@ -1,10 +1,16 @@
 import SwiftUI
 import WidgetKit
 
-@main struct rH4:App {
- @UIApplicationDelegateAdaptor(dL6.self) var dl
- @StateObject private var n=xN3()
- var body:some Scene {WindowGroup {jB8().environmentObject(n).preferredColorScheme(.dark)}}
+@main struct rH4: App {
+  @UIApplicationDelegateAdaptor(dL6.self) var dl
+  @StateObject private var n = xN3()
+  var body: some Scene {
+    WindowGroup {
+      LaunchContent {
+        jB8().environmentObject(n).preferredColorScheme(.dark)
+      }
+    }
+  }
 }
 
 struct aQ3:Identifiable {let id=UUID();let lesson:Int?;let questions:[qV4]}
@@ -30,7 +36,7 @@ struct jB8:View {
      }
      .tint(vP6.lime)
      .sheet(item:$quiz){vC8(a:$0).environmentObject(n).interactiveDismissDisabled()}
-     .onOpenURL{url in open(url,c)}
+     .onNativeURL{url in open(url,c)}
      .onReceive(NotificationCenter.default.publisher(for:Notification.Name("lumen.today"))){_ in UserDefaults.standard.removeObject(forKey:"lumen.pendingToday");tab=0;path=[c.n4().id]}
      #if DEBUG
      .sheet(item:Binding<zG1?>(get:{debugFamily.map{zG1(f:$0)}},set:{debugFamily=$0?.f})) {q in

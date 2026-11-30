@@ -1,0 +1,14 @@
+{
+  "locales": [
+    "en-GB",
+    "en-US",
+    "zh-Hant",
+    "ar-SA"
+  ],
+  "files": {
+    "metadata/en-GB/release_notes.txt": "f4cc62113e6bc980421acb5b0695655196345e47699ce5abbc0dc941686e9cb0",
+    "metadata/en-US/release_notes.txt": "bd2063cb7efbe3f0193a4978f487f0ab43f2ee19287a1ce4c7b639b93c6722c2",
+    "metadata/zh-Hant/release_notes.txt": "2465a4c39aed39295d9f7fd52260d205601df38b00db73c30a9a657bba8372c1",
+    "metadata/ar-SA/release_notes.txt": "7bb55415d5ba55f03a0f9161001991ac0d378e9a1ebc7a4445c30afa7fa63279"
+  }
+}
