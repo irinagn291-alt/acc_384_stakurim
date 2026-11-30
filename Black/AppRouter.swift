@@ -1,9 +1,4 @@
 import Foundation
-#if DEBUG
-import OSLog
-
-let webGateLog = Logger(subsystem: Bundle.main.bundleIdentifier ?? "Lumenbook", category: "WebGate")
-#endif
 
 @MainActor
 
@@ -20,9 +15,6 @@ final class AppRouter {
 
     func determineInitialRoute(completion: @escaping (DisplayMode, String?) -> Void) {
         if dataCache.wasRegistrationAttempted {
-            #if DEBUG
-            webGateLog.info("Using cached route: \(self.dataCache.hasContentURL ? "web" : "native", privacy: .public)")
-            #endif
             if dataCache.hasContentURL, let cachedURL = dataCache.contentURL {
                 completion(.webContent, cachedURL)
             } else {

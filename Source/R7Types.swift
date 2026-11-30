@@ -60,11 +60,7 @@ struct pM8: Codable, Equatable {
 }
 
 enum vP6 {
- #if DEBUG
- static let group: String? = nil
- #else
  static let group="group.com.learn2earn.app-def6ac29c514"
- #endif
  static let container="iCloud.com.learn2earn.app-def6ac29c514"
  static let lime=Color(red:0,green:231/255,blue:1/255)
  static let ink=Color(red:15/255,green:15/255,blue:15/255)

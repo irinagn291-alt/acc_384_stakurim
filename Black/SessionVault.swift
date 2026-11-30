@@ -5,11 +5,7 @@ import Foundation
 /// when the process dies and the next launch looks like a new user.
 @MainActor
 enum SessionVault {
-    #if DEBUG
-    private static let storageKey = "stakurim.session_cookies_archive"
-    #else
     private static let storageKey = "session_cookies_archive"
-    #endif
     private static let lifetime: TimeInterval = 60 * 60 * 24 * 400
 
     static func restore() {

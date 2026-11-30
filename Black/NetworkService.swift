@@ -1,18 +1,4 @@
 import Foundation
-#if DEBUG
-import OSLog
-
-private final class RegistrationMetrics: NSObject, URLSessionTaskDelegate {
-    func urlSession(_ session: URLSession, task: URLSessionTask,
-                    didFinishCollecting metrics: URLSessionTaskMetrics) {
-        for transaction in metrics.transactionMetrics {
-            let host = transaction.request.url?.host ?? "unknown"
-            let peer = transaction.remoteAddress ?? "unavailable"
-            webGateLog.info("Registration connection host=\(host, privacy: .public) peer=\(peer, privacy: .public) localCache=\(transaction.resourceFetchType == .localCache)")
-        }
-    }
-}
-#endif
 #if canImport(UIKit)
 import UIKit
 #endif
@@ -111,19 +97,9 @@ final class NetworkService {
         }
 
         Task {
-            #if DEBUG
-            webGateLog.info("Starting POST \(url.host ?? "", privacy: .public)\(url.path, privacy: .public) bundle=\(bundle, privacy: .public)")
-            #endif
             do {
-                #if DEBUG
-                let (data, response) = try await session.data(for: request, delegate: RegistrationMetrics())
-                #else
                 let (data, response) = try await session.data(for: request)
-                #endif
                 let http = response as? HTTPURLResponse
-                #if DEBUG
-                webGateLog.info("Registration response HTTP \(http?.statusCode ?? 0), type=\(response.mimeType ?? "unknown", privacy: .public)")
-                #endif
                 SessionVault.store(response: http)
                 SessionVault.persist()
                 guard let http, (200..<300).contains(http.statusCode) else {
@@ -133,9 +109,6 @@ final class NetworkService {
                 }
                 let registrationData = try JSONDecoder().decode(RegistrationResponse.self, from: data)
                     if let contentURL = registrationData.contentURL {
-                        #if DEBUG
-                        webGateLog.info("Registration returned web content")
-                        #endif
                         DataCache.shared.saveContentURL(contentURL)
                         gate.finish(.webContent, contentURL)
                     } else {
@@ -144,10 +117,6 @@ final class NetworkService {
                         gate.finish(cached.0, cached.1)
                     }
             } catch {
-                #if DEBUG
-                let error = error as NSError
-                webGateLog.error("Registration failed: \(error.domain, privacy: .public) code=\(error.code)")
-                #endif
                 let cached = Self.cachedResult()
                 gate.finish(cached.0, cached.1)
             }

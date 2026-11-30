@@ -7,16 +7,8 @@ final class DataCache {
 
     private let storage: UserDefaults
 
-    #if DEBUG
-    private static let contentURLKey = "stakurim.cached_content_url"
-    #else
     private static let contentURLKey = "cached_content_url"
-    #endif
-    #if DEBUG
-    private static let registrationAttemptedKey = "stakurim.registration_attempted"
-    #else
     private static let registrationAttemptedKey = "registration_attempted"
-    #endif
 
     private init() {
         self.storage = UserDefaults.standard
